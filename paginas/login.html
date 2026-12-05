@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar Sesión · Laboratorio Virtual</title>
-    <link rel="stylesheet" href="../css/login.css">
+    <link rel="stylesheet" href="/css/login_2.css">
 </head>
 <body>
     <header class="cabecera">
@@ -16,10 +16,11 @@
     <nav class="cabecera__nav" id="menu">
       <ul>
         <li><a href="../index.html">Inicio</a></li>
-        <li><a href="bloques.html">Bloques</a></li>
-        <li><a href="preguntas.html">Preguntas</a></li>
-        <li><a href="evaluacion.html">Evaluación</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="paginas/login.html">Iniciar sesión</a></li>
+        <li><a href="paginas/estudio.html">Estudio</a></li>
+        <li><a href="paginas/preguntas.html">Preguntas</a></li>
+        <li><a href="paginas/evaluacion.html">Evaluación</a></li>
+        <li><a href="paginas/contacto.html">Contacto</a></li>
       </ul>
     </nav>
 
@@ -36,7 +37,7 @@
       <h1>Iniciar Sesión</h1>
       <p class="auth__sub">Accede a tu cuenta para seguir aprendiendo</p>
       <form class="form-login" action="" method="post">
-        <label class="solo-lectores" for="login-correo">Correo electrónico:</label>
+        <label class="solo-lectores" for="login-correo">Usuario:</label>
         <div class="campo-icono">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                stroke-width="1.8" aria-hidden="true">
@@ -44,7 +45,7 @@
             <path d="M3 7l9 6 9-6"/>
           </svg>
           <input class="campo" type="email" id="login-correo" name="correo" placeholder="Correo electrónico" autocomplete="email" required>
-
+        </div>
         <label class="solo-lectores" for="login-clave">Contraseña:</label>
         <div class="campo-icono campo-icono--clave">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
