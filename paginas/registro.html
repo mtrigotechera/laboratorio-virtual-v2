@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear cuenta · Laboratorio Virtual</title>
+    <link rel="stylesheet" href="/css/login_2.css">
+</head>
+<body>
+    <header class="cabecera">
+    <a class="cabecera__logo" href="../index.html">
+      <img src="../img/logo.svg" alt="" width="40" height="40">
+      <span>Laboratorio Virtual<br>de Física</span>
+    </a>
+
+    <nav class="cabecera__nav" id="menu">
+      <ul>
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="login.html">Iniciar sesión</a></li>
+        <li><a href="paginas/estudio.html">Estudio</a></li>
+        <li><a href="paginas/preguntas.html">Preguntas</a></li>
+        <li><a href="paginas/evaluacion.html">Evaluación</a></li>
+        <li><a href="paginas/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <button class="cabecera__hamburguesa" id="boton-menu"
+            aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+    <main class="contenedor">
+    <section class="auth tarjeta">
+      <h1>Crear cuenta</h1>
+      <p class="auth__sub">Únete a nuestro laboratorio virtual</p>
+
+      <form id="form-registro" novalidate>
+        <label class="solo-lectores" for="reg-usuario">Nombre de usuario: Sin espacios, tildes o ñ</label>
+        <div class="campo-icono">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>
+          </svg>
+          <input class="campo" type="text" id="reg-usuario" name="usuario"
+                 placeholder="Nombre de usuario" autocomplete="username"
+                 minlength="3" required>
+        </div>
+        
+
+        <label class="solo-lectores" for="reg-correo">Correo electrónico </label>
+        <div class="campo-icono">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="M3 7l9 6 9-6"/>
+          </svg>
+          <input class="campo" type="email" id="reg-correo" name="correo"
+                 placeholder="Correo electrónico" autocomplete="email" required>
+        </div>
+        
+
+        <label class="solo-lectores" for="reg-clave">Contraseña</label>
+        <div class="campo-icono campo-icono--clave">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" aria-hidden="true">
+            <rect x="5" y="11" width="14" height="9" rx="2"/>
+            <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+          </svg>
+          <input class="campo" type="password" id="reg-clave" name="clave"
+                 placeholder="Contraseña (mínimo 8 caracteres)" autocomplete="new-password"
+                 minlength="8" required>
+          <button class="ver-contrasena" type="button" aria-label="Mostrar contraseña">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" aria-hidden="true">
+              <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+
+        <label class="solo-lectores" for="reg-clave2">Confirmar contraseña</label>
+        <div class="campo-icono campo-icono--clave">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.8" aria-hidden="true">
+            <rect x="5" y="11" width="14" height="9" rx="2"/>
+            <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+          </svg>
+          <input class="campo" type="password" id="reg-clave2" name="clave2"
+                 placeholder="Confirmar contraseña" autocomplete="new-password" required>
+          <button class="ver-contrasena" type="button" aria-label="Mostrar contraseña">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.8" aria-hidden="true">
+              <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+
+        <button class="boton boton--ancho" type="submit">Registrarse →</button>
+        <p class="error" role="alert"></p>
+        <p class="estado" role="status"></p>
+      </form>
+
+      <p class="auth__enlaces">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    </section>
+  </main>
+ <script src="/main.js"></script>
+  <script src="/js/login.js"></script>
+</body>
+</html>

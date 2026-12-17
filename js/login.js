@@ -74,9 +74,9 @@ function validarRegistro(formulario) {
   const clave = formulario.elements["clave"].value;
   const clave2 = formulario.elements["clave2"].value;
 
-  if (!/^[A-Za-z0-9_.-]{3,20}$/.test(usuario)) {
-    return "El usuario debe tener de 3 a 20 caracteres: letras, números, punto, guion o guion bajo.";
-  }
+  if (!/^[\p{L}\p{N} ._-]{3,20}$/u.test(usuario)) {
+  return "El nombre de usuario debe tener entre 3 y 20 caracteres.";
+}
   if (clave.length < 8) {
     return "La contraseña debe tener al menos 8 caracteres.";
   }
